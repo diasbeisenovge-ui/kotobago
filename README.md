@@ -1,0 +1,2 @@
+# kotobago
+Kanji Game
