@@ -1,0 +1,182 @@
+[gd_scene format=3 uid="uid://chrf03wh2d8ct"]
+
+[ext_resource type="Script" uid="uid://cl2qs6f813wfk" path="res://scripts/kana_game.gd" id="1_h4l6t"]
+[ext_resource type="FontFile" uid="uid://g86xen5g538v" path="res://assets/fonts/NotoSansJP-Regular.ttf" id="2_busqd"]
+[ext_resource type="ButtonGroup" uid="uid://uli2oghccvq8" path="res://data/jlpt_button_group.tres" id="3_busqd"]
+
+[node name="main" type="Control" unique_id=426936904]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_h4l6t")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=2082583150]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 56
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 20
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=667129511]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="TopBar" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=1107569477]
+layout_mode = 2
+
+[node name="BackButton" type="Button" parent="MarginContainer/VBoxContainer/TopBar" unique_id=1812101357]
+custom_minimum_size = Vector2(140, 64)
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "← Меню"
+
+[node name="StreakLabel" type="Label" parent="MarginContainer/VBoxContainer/TopBar" unique_id=809146100]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 32
+text = "Streak: 0"
+horizontal_alignment = 1
+
+[node name="WordDisplay" type="VBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=1315437331]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 12
+
+[node name="MainWordLabel" type="Label" parent="MarginContainer/VBoxContainer/WordDisplay" unique_id=998849763]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+size_flags_vertical = 1
+theme_override_fonts/font = ExtResource("2_busqd")
+theme_override_font_sizes/font_size = 84
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="SubWordLabel" type="Label" parent="MarginContainer/VBoxContainer/WordDisplay" unique_id=824746230]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+size_flags_vertical = 1
+theme_override_colors/font_color = Color(0.72156864, 0.7529412, 0.8, 1)
+theme_override_fonts/font = ExtResource("2_busqd")
+theme_override_font_sizes/font_size = 34
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="AnswersGrid" type="GridContainer" parent="MarginContainer/VBoxContainer" unique_id=1230861813]
+custom_minimum_size = Vector2(0, 120)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 2
+theme_override_constants/h_separation = 120
+theme_override_constants/v_separation = 80
+columns = 2
+
+[node name="AnswerButton1" type="Button" parent="MarginContainer/VBoxContainer/AnswersGrid" unique_id=470655493]
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_font_sizes/font_size = 64
+
+[node name="AnswerButton2" type="Button" parent="MarginContainer/VBoxContainer/AnswersGrid" unique_id=187574306]
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_font_sizes/font_size = 64
+
+[node name="AnswerButton3" type="Button" parent="MarginContainer/VBoxContainer/AnswersGrid" unique_id=2000983167]
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_font_sizes/font_size = 64
+
+[node name="AnswerButton4" type="Button" parent="MarginContainer/VBoxContainer/AnswersGrid" unique_id=519472329]
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_font_sizes/font_size = 64
+
+[node name="SettingsPanel" type="PanelContainer" parent="MarginContainer/VBoxContainer" unique_id=468093170]
+layout_mode = 2
+
+[node name="Panel Margin" type="MarginContainer" parent="MarginContainer/VBoxContainer/SettingsPanel" unique_id=220345109]
+layout_mode = 2
+
+[node name="SettingsVBox" type="VBoxContainer" parent="MarginContainer/VBoxContainer/SettingsPanel/Panel Margin" unique_id=670533629]
+layout_mode = 2
+
+[node name="LevelRow" type="HBoxContainer" parent="MarginContainer/VBoxContainer/SettingsPanel/Panel Margin/SettingsVBox" unique_id=1401549565]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="BtnN5" type="Button" parent="MarginContainer/VBoxContainer/SettingsPanel/Panel Margin/SettingsVBox/LevelRow" unique_id=2085035075]
+custom_minimum_size = Vector2(0, 56)
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+toggle_mode = true
+button_pressed = true
+button_group = ExtResource("3_busqd")
+text = "N5"
+
+[node name="BtnN4" type="Button" parent="MarginContainer/VBoxContainer/SettingsPanel/Panel Margin/SettingsVBox/LevelRow" unique_id=170570109]
+custom_minimum_size = Vector2(0, 56)
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+toggle_mode = true
+button_group = ExtResource("3_busqd")
+text = "N4"
+
+[node name="BtnN3" type="Button" parent="MarginContainer/VBoxContainer/SettingsPanel/Panel Margin/SettingsVBox/LevelRow" unique_id=397561684]
+custom_minimum_size = Vector2(0, 56)
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+toggle_mode = true
+button_group = ExtResource("3_busqd")
+text = "N3"
+
+[node name="BtnN2" type="Button" parent="MarginContainer/VBoxContainer/SettingsPanel/Panel Margin/SettingsVBox/LevelRow" unique_id=1162361267]
+custom_minimum_size = Vector2(0, 56)
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+toggle_mode = true
+button_group = ExtResource("3_busqd")
+text = "N2"
+
+[node name="BtnN1" type="Button" parent="MarginContainer/VBoxContainer/SettingsPanel/Panel Margin/SettingsVBox/LevelRow" unique_id=12117201]
+custom_minimum_size = Vector2(0, 56)
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+toggle_mode = true
+button_group = ExtResource("3_busqd")
+text = "N1"
+
+[node name="FormatRow" type="HBoxContainer" parent="MarginContainer/VBoxContainer/SettingsPanel/Panel Margin/SettingsVBox" unique_id=340845963]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="CheckKanji" type="CheckBox" parent="MarginContainer/VBoxContainer/SettingsPanel/Panel Margin/SettingsVBox/FormatRow" unique_id=650242031]
+layout_mode = 2
+size_flags_horizontal = 6
+theme_override_font_sizes/font_size = 26
+button_pressed = true
+text = "Кандзи"
+
+[node name="CheckKana" type="CheckBox" parent="MarginContainer/VBoxContainer/SettingsPanel/Panel Margin/SettingsVBox/FormatRow" unique_id=339136771]
+layout_mode = 2
+size_flags_horizontal = 6
+theme_override_font_sizes/font_size = 26
+text = "Кана"
+
+[node name="CheckRomaji" type="CheckBox" parent="MarginContainer/VBoxContainer/SettingsPanel/Panel Margin/SettingsVBox/FormatRow" unique_id=919904536]
+layout_mode = 2
+size_flags_horizontal = 6
+theme_override_font_sizes/font_size = 26
+text = "Ромадзи"

@@ -1,0 +1,20 @@
+[
+  { "kanji": "猫", "kana": "ねこ", "romaji": "neko", "meaning": "кошка" },
+  { "kanji": "犬", "kana": "いぬ", "romaji": "inu", "meaning": "собака" },
+  { "kanji": "水", "kana": "みず", "romaji": "mizu", "meaning": "вода" },
+  { "kanji": "本", "kana": "ほん", "romaji": "hon", "meaning": "книга" },
+  { "kanji": "人", "kana": "ひと", "romaji": "hito", "meaning": "человек" },
+  { "kanji": "山", "kana": "やま", "romaji": "yama", "meaning": "гора" },
+  { "kanji": "川", "kana": "かわ", "romaji": "kawa", "meaning": "река" },
+  { "kanji": "木", "kana": "き", "romaji": "ki", "meaning": "дерево" },
+  { "kanji": "空", "kana": "そら", "romaji": "sora", "meaning": "небо" },
+  { "kanji": "雨", "kana": "あめ", "romaji": "ame", "meaning": "дождь" },
+  { "kanji": "車", "kana": "くるま", "romaji": "kuruma", "meaning": "машина" },
+  { "kanji": "駅", "kana": "えき", "romaji": "eki", "meaning": "станция" },
+  { "kanji": "家", "kana": "いえ", "romaji": "ie", "meaning": "дом" },
+  { "kanji": "魚", "kana": "さかな", "romaji": "sakana", "meaning": "рыба" },
+  { "kanji": "食べる", "kana": "たべる", "romaji": "taberu", "meaning": "есть (кушать)" },
+  { "kanji": "", "kana": "ありがとう", "romaji": "arigatou", "meaning": "спасибо" },
+  { "kanji": "", "kana": "パン", "romaji": "pan", "meaning": "хлеб" },
+  { "kanji": "", "kana": "テレビ", "romaji": "terebi", "meaning": "телевизор" }
+]

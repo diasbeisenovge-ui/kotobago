@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="KotobaGo"
-run/main_scene="uid://fn0545ko4jer"
+run/main_scene="uid://dxkm8we3an0iq"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 

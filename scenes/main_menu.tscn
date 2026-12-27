@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://dxkm8we3an0iq"]
+
+[ext_resource type="Script" uid="uid://cl2qs6f813wfk" path="res://scripts/kana_game.gd" id="1_l6cm7"]
+
+[node name="MainMenu" type="Control" unique_id=2141196072]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_l6cm7")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1630701357]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 48
+theme_override_constants/margin_top = 96
+theme_override_constants/margin_right = 48
+theme_override_constants/margin_bottom = 96
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=861380256]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme_override_constants/separation = 28
+
+[node name="TitleLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1346274481]
+layout_mode = 2
+theme_override_font_sizes/font_size = 64
+text = "Kotoba GO"
+horizontal_alignment = 1
+
+[node name="KanaButton" type="Button" parent="MarginContainer/VBoxContainer" unique_id=2035496491]
+custom_minimum_size = Vector2(0, 120)
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "Изучение Каны"
+
+[node name="WordButton" type="Button" parent="MarginContainer/VBoxContainer" unique_id=191876521]
+custom_minimum_size = Vector2(0, 120)
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "Угадывание слов"
