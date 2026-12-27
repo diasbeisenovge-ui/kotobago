@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://chrf03wh2d8ct"]
 
-[ext_resource type="Script" uid="uid://cl2qs6f813wfk" path="res://scripts/kana_game.gd" id="1_h4l6t"]
+[ext_resource type="Script" uid="uid://rsej041juw15" path="res://scripts/word_game.gd" id="1_busqd"]
 [ext_resource type="FontFile" uid="uid://g86xen5g538v" path="res://assets/fonts/NotoSansJP-Regular.ttf" id="2_busqd"]
 [ext_resource type="ButtonGroup" uid="uid://uli2oghccvq8" path="res://data/jlpt_button_group.tres" id="3_busqd"]
 
@@ -11,7 +11,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_h4l6t")
+script = ExtResource("1_busqd")
 
 [node name="MarginContainer" type="MarginContainer" parent="." unique_id=2082583150]
 layout_mode = 1
@@ -78,7 +78,6 @@ size_flags_horizontal = 4
 size_flags_vertical = 2
 theme_override_constants/h_separation = 120
 theme_override_constants/v_separation = 80
-columns = 2
 
 [node name="AnswerButton1" type="Button" parent="MarginContainer/VBoxContainer/AnswersGrid" unique_id=470655493]
 custom_minimum_size = Vector2(0, 60)
@@ -107,17 +106,17 @@ theme_override_font_sizes/font_size = 64
 [node name="SettingsPanel" type="PanelContainer" parent="MarginContainer/VBoxContainer" unique_id=468093170]
 layout_mode = 2
 
-[node name="Panel Margin" type="MarginContainer" parent="MarginContainer/VBoxContainer/SettingsPanel" unique_id=220345109]
+[node name="PanelMargin" type="MarginContainer" parent="MarginContainer/VBoxContainer/SettingsPanel" unique_id=220345109]
 layout_mode = 2
 
-[node name="SettingsVBox" type="VBoxContainer" parent="MarginContainer/VBoxContainer/SettingsPanel/Panel Margin" unique_id=670533629]
+[node name="SettingsVBox" type="VBoxContainer" parent="MarginContainer/VBoxContainer/SettingsPanel/PanelMargin" unique_id=670533629]
 layout_mode = 2
 
-[node name="LevelRow" type="HBoxContainer" parent="MarginContainer/VBoxContainer/SettingsPanel/Panel Margin/SettingsVBox" unique_id=1401549565]
+[node name="LevelRow" type="HBoxContainer" parent="MarginContainer/VBoxContainer/SettingsPanel/PanelMargin/SettingsVBox" unique_id=1401549565]
 layout_mode = 2
 theme_override_constants/separation = 12
 
-[node name="BtnN5" type="Button" parent="MarginContainer/VBoxContainer/SettingsPanel/Panel Margin/SettingsVBox/LevelRow" unique_id=2085035075]
+[node name="BtnN5" type="Button" parent="MarginContainer/VBoxContainer/SettingsPanel/PanelMargin/SettingsVBox/LevelRow" unique_id=2085035075]
 custom_minimum_size = Vector2(0, 56)
 layout_mode = 2
 theme_override_font_sizes/font_size = 26
@@ -126,7 +125,7 @@ button_pressed = true
 button_group = ExtResource("3_busqd")
 text = "N5"
 
-[node name="BtnN4" type="Button" parent="MarginContainer/VBoxContainer/SettingsPanel/Panel Margin/SettingsVBox/LevelRow" unique_id=170570109]
+[node name="BtnN4" type="Button" parent="MarginContainer/VBoxContainer/SettingsPanel/PanelMargin/SettingsVBox/LevelRow" unique_id=170570109]
 custom_minimum_size = Vector2(0, 56)
 layout_mode = 2
 theme_override_font_sizes/font_size = 26
@@ -134,7 +133,7 @@ toggle_mode = true
 button_group = ExtResource("3_busqd")
 text = "N4"
 
-[node name="BtnN3" type="Button" parent="MarginContainer/VBoxContainer/SettingsPanel/Panel Margin/SettingsVBox/LevelRow" unique_id=397561684]
+[node name="BtnN3" type="Button" parent="MarginContainer/VBoxContainer/SettingsPanel/PanelMargin/SettingsVBox/LevelRow" unique_id=397561684]
 custom_minimum_size = Vector2(0, 56)
 layout_mode = 2
 theme_override_font_sizes/font_size = 26
@@ -142,7 +141,7 @@ toggle_mode = true
 button_group = ExtResource("3_busqd")
 text = "N3"
 
-[node name="BtnN2" type="Button" parent="MarginContainer/VBoxContainer/SettingsPanel/Panel Margin/SettingsVBox/LevelRow" unique_id=1162361267]
+[node name="BtnN2" type="Button" parent="MarginContainer/VBoxContainer/SettingsPanel/PanelMargin/SettingsVBox/LevelRow" unique_id=1162361267]
 custom_minimum_size = Vector2(0, 56)
 layout_mode = 2
 theme_override_font_sizes/font_size = 26
@@ -150,7 +149,7 @@ toggle_mode = true
 button_group = ExtResource("3_busqd")
 text = "N2"
 
-[node name="BtnN1" type="Button" parent="MarginContainer/VBoxContainer/SettingsPanel/Panel Margin/SettingsVBox/LevelRow" unique_id=12117201]
+[node name="BtnN1" type="Button" parent="MarginContainer/VBoxContainer/SettingsPanel/PanelMargin/SettingsVBox/LevelRow" unique_id=12117201]
 custom_minimum_size = Vector2(0, 56)
 layout_mode = 2
 theme_override_font_sizes/font_size = 26
@@ -158,24 +157,24 @@ toggle_mode = true
 button_group = ExtResource("3_busqd")
 text = "N1"
 
-[node name="FormatRow" type="HBoxContainer" parent="MarginContainer/VBoxContainer/SettingsPanel/Panel Margin/SettingsVBox" unique_id=340845963]
+[node name="FormatRow" type="HBoxContainer" parent="MarginContainer/VBoxContainer/SettingsPanel/PanelMargin/SettingsVBox" unique_id=340845963]
 layout_mode = 2
 theme_override_constants/separation = 8
 
-[node name="CheckKanji" type="CheckBox" parent="MarginContainer/VBoxContainer/SettingsPanel/Panel Margin/SettingsVBox/FormatRow" unique_id=650242031]
+[node name="CheckKanji" type="CheckBox" parent="MarginContainer/VBoxContainer/SettingsPanel/PanelMargin/SettingsVBox/FormatRow" unique_id=650242031]
 layout_mode = 2
 size_flags_horizontal = 6
 theme_override_font_sizes/font_size = 26
 button_pressed = true
 text = "Кандзи"
 
-[node name="CheckKana" type="CheckBox" parent="MarginContainer/VBoxContainer/SettingsPanel/Panel Margin/SettingsVBox/FormatRow" unique_id=339136771]
+[node name="CheckKana" type="CheckBox" parent="MarginContainer/VBoxContainer/SettingsPanel/PanelMargin/SettingsVBox/FormatRow" unique_id=339136771]
 layout_mode = 2
 size_flags_horizontal = 6
 theme_override_font_sizes/font_size = 26
 text = "Кана"
 
-[node name="CheckRomaji" type="CheckBox" parent="MarginContainer/VBoxContainer/SettingsPanel/Panel Margin/SettingsVBox/FormatRow" unique_id=919904536]
+[node name="CheckRomaji" type="CheckBox" parent="MarginContainer/VBoxContainer/SettingsPanel/PanelMargin/SettingsVBox/FormatRow" unique_id=919904536]
 layout_mode = 2
 size_flags_horizontal = 6
 theme_override_font_sizes/font_size = 26

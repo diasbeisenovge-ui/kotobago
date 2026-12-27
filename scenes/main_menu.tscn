@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dxkm8we3an0iq"]
 
-[ext_resource type="Script" uid="uid://cl2qs6f813wfk" path="res://scripts/kana_game.gd" id="1_l6cm7"]
+[ext_resource type="Script" uid="uid://choaslxpkbwmq" path="res://scripts/main_menu.gd" id="1_l6cm7"]
 
 [node name="MainMenu" type="Control" unique_id=2141196072]
 layout_mode = 3
